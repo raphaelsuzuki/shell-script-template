@@ -1,0 +1,18 @@
+# Configuration for [Project Title]
+
+# --- General Settings ---
+
+# LOG_DIR: Directory where log files will be stored.
+# Default: /var/log/[script-name]
+# LOG_DIR="/var/log/my-custom-logs"
+
+# NOTIFY_EMAIL: Email address to send error notifications.
+# Leave empty to disable email notifications.
+# NOTIFY_EMAIL="your_email@example.com"
+
+# --- Script-Specific Settings ---
+
+# EXAMPLE_SETTING: A sample setting for your script.
+# EXAMPLE_SETTING="value"
+
+# Add more specific configuration variables here as needed.
